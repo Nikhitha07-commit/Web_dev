@@ -1,0 +1,77 @@
+Remember:div,p are block line element(they come at differe
+nt line).
+but span is a inline element(we get everything is same line)
+What are Semantic tags?
+1.<header>:Used to represent the top section
+2.<nav>:Signifies a navigation menu on the web page
+3.<article>:indicates a self-contained piece of content, such as a blog post or news articles
+4.<section>:represents a thematic grouping of content of a web page
+5.<aside>:typically used for sidebars
+6.<footer>:represents footer of a web page,usually containing copyright information and content details
+7.<figure> and <figcaption>:Used for embedding images,diagrams or chats along with the caption.
+8.<main>:signifies the main content area of web page.
+9.<time>:used to reperesent time related information.
+ 
+ how to use <article> and <section> tags
+  
+  <article>
+  <h2>article title</h2>
+  <section>
+  <p>Content here</p>
+  </section>
+  </article>
+---------------------------------------------------------------------------------------------------------------
+
+  How to add css to an html page?
+  
+  There are 3 ways to add css to html
+  1.Inline css:This is used in an Html page using style attribute
+  2.Internal css:It means to add a style tag and place the html page's style within it.
+  3.External css:It means to create a .css file and place all your styles inside that .css file              
+
+----------------------------------------------------------------------------------------------------------------
+
+CSS Boxmodel 
+1.Content:The innermost componentnof the boxmodel is the actual content of the element.It can be text,image,videos,etc
+          The content area is defined by the width and height properties.
+2.Padding:The space between the actual content and the border of element is the padding.
+3.Border:The border surrounds the content and padding and gives the visual border of the element.
+4.Margin:The margin is the space outside the element that seperates it from other elements in the layout.
+
+-------------------------------------------------------------------------------------------------------------------
+
+The Cascade Algorithm
+CSS stands for cascading stylesheets.The cascade is the algorithm for solving conflicts where multiple css rules apply 
+to an Html element. Its the reason that the text of the button styled with the above css will be purple.
+Understanding the cascade algorithm helps you understand how the browser resolves conflicts like this.The cascade algorithm has 4 
+distinct stages. 
+1.Position and order of appearance: the order in which your css rules appear.
+2.Specificity :an algorithm that determines which css selector has the strongest match.
+               inline style>id selector>class or attribute selector>element selector>universal selector 
+3.origin:the order in which css appears and where it comes from,whether that is a browser style,css from a browser extension or
+             your authored css
+4.Importance:some css rules are weighted more heavily than others,especially with the important rule type             
+
+Specificity calculation:
+To calculate Specificity
+1.universal selector:0
+2.element selector or pseudo selector:1
+3.class selector,attribute selectors and pseudo selectors:10
+4.id selector:100
+5.inline style:1000
+Then add up the value of all the parts in th e selector.
+ex:
+<h1 id="title" class="h1">code with harry</h1>
+Here specificity value will be 111 because ID has a specificity of 100,the class
+has a specificity of 10,and h1 has specificity of 1. 
+
+quiz:
+what is the specificity of following selector:
+a.harryclass.rohan-class[href]:hover{
+  color:red;
+}
+a=1
+.harryclass=10
+.rohanclass=10
+.href(attribute selector)=10
+.hover(pseudo selector):10

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+            padding: 0px;
+        }
+        html{
+            font-size: 12px;
+        }
+        .box{/*We use vw because to get resolution.If we use 
+            only pixel then it will be valid for only limited 
+            displays.*/
+            box-sizing: border-box;
+            border:2px solid brown;
+            /*width:2048px;*/
+            width:80vw;
+            background-color: aquamarine;
+            margin:auto;
+            /*vh represents percentage of the viewport height.
+            for example,50vh would be 50% of height of the viewport,so
+            it is resonsive to the screen size*/
+            height: 10vh;
+        }
+        .container{
+            box-sizing: border-box;
+            border:2px solid brown;
+            /*width:2048px;*/
+            width:80vw;
+            /*height:80vh;*/
+            min-height: 80vh;
+            font-size:16px;
+            background-color: aquamarine;
+            /*to get in center auto*/
+            margin:23px auto;
+            
+        }
+        .container >div{/*em(parent based)is a multilier of current pixel value
+            if you give 18px and then when you give 1.5em ,the font
+            becomes 27px*/
+           /* font-size: 1em;*/
+           /*rem(root based) is a multiplier on current value in respective
+           to the root element,html is a root value*/
+           font-size: 2rem;
+           border:2px solid red;
+           /*parent based*/
+           width:50%;
+        }
+        .container>div>div {
+            border:2px solid blue;
+            width:50%;
+        }
+        .mycont{
+            box-sizing: border-box;
+             border:2px solid brown;
+            background-color: brown;
+            color:azure;
+            font-size: 22px;
+            /*vmin in phone will be width and vmin in computer
+            will be height*/
+            margin:23px auto;
+            /*width:100vmin;*/
+            width:80vw;
+        }
+    </style>
+</head>
+<body>
+     <div class="box">This is a box</div>
+     <div class="container">
+        <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Placeat quam culpa mollitia suscipit quidem. Expedita provident facilis nesciunt accusantium facere laborum perferendis molestias? Iusto, rem incidunt corrupti libero aperiam alias consequuntur eius provident autem, voluptas consectetur fugiat est, minima nulla perferendis saepe similique beatae! Vero rerum dolorem praesentium aspernatur sapiente vitae nihil. Quo accusantium velit deleniti 
+        </p><!--text will get adjusted as you add -->
+        <div>Lorem ipsum dolor sit amet consectetur adipisicing elit.Optio asperiores sapiente pariatur quae deleniti eum qui in, iusto quidem maiores saepe beatae deserunt.
+            <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae perspiciatis modi error dignissimos inventore commodi? Sit hic iure aspernatur, placeat tempore expedita porro.</div>
+        </div>
+
+    </div>
+    <div class="mycont">
+        I am a container
+    </div>
+    </body>
+</html>

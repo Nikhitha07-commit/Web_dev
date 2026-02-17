@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Element selector: when we add another div ,the background of this background also turn red*/
+        div{
+            background-color: rgb(19, 219, 152);
+        }
+        /*class selector: .red means class is red*/
+        .red{ 
+            background-color: blue;
+        }
+        /*Id selector:#green means id is green*/
+        #green{
+            background-color: antiquewhite;
+        }
+        /*child selector:p is a direct child of div. Even if you use article tag and then write p ,it will again give the same thing */
+        div>p{
+             color:brown;
+             background-color: violet;
+        }
+        /*descendant selectors:div must contain p.No matter what p should be in div */
+        div p{
+           color:brown;
+           background-color: violet;
+        }
+        /*universal selsector:*/
+        *{
+            margin:0;
+            padding:0;
+        }
+        /*Pseudo selsector:*/
+        a:visited{
+           background-color: blue;
+        }
+        a:link{
+           color:yellow; 
+        }
+        a:active/*here when you press any link its backgrond appear as red*/{
+            background-color: red;
+        }
+        a:hover{
+            background-color: blue;
+        }
+        a:first-child/*in any class the first child p*/ {
+            background-color: aqua;
+        }
+        /*attribute selector*/
+        [data-x=a]{
+            background-color: brown;
+        }
+    </style>        
+</head>        
+<body> 
+    <main class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+    </main>       
+    <div>
+    i am a div
+    </div>
+    <div class="red">
+        i am good
+        <p>i am a para inside div</p>
+    </div>
+    <div id="green">
+        i am good
+    </div>
+    <a href="https://www.google.com">google</a>
+    <div>
+    <!--what is attribute selector?-->
+        <h1 data-x="a">css specificity</h1>
+    </div>
+</body>
+</html>
